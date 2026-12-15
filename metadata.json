@@ -1,0 +1,6 @@
+{
+  "name": "VAI.AI",
+  "description": "Smarter Security Assessment Through AI-Assisted Analysis — Design-stage prototype featuring an 8-stage assessment pipeline, scope validation, live triage, advisory AI modules, and structured reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1169 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VAI.AI — Smarter Security Assessment Through AI-Assisted Analysis</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c63a851e7350bcf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'stage-ai': '#8B5CF6',
+        'on-stage-ai': '#0F0F0F',
+        'stage-ai-container': '#231446',
+        'on-stage-ai-container': '#E9DDFF',
+        'stage-tool': '#0EA5E9',
+        'on-stage-tool': '#001F2A',
+        'stage-tool-container': '#0C2D42',
+        'on-stage-tool-container': '#BAE6FD',
+        'stage-human': '#14B8A6',
+        'on-stage-human': '#00201C',
+        'stage-human-container': '#0B3330',
+        'on-stage-human-container': '#CCFBF1',
+        'sev-critical': '#DC2626',
+        'on-sev-critical': '#FFFFFF',
+        'sev-critical-container': '#3B1115',
+        'on-sev-critical-container': '#FECACA',
+        'sev-high': '#F97316',
+        'on-sev-high': '#1F0D00',
+        'sev-high-container': '#3B1E0A',
+        'on-sev-high-container': '#FED7AA',
+        'sev-medium': '#EAB308',
+        'on-sev-medium': '#1F1800',
+        'sev-medium-container': '#362B07',
+        'on-sev-medium-container': '#FEF08A',
+        'sev-low': '#22C55E',
+        'on-sev-low': '#00210B',
+        'sev-low-container': '#0C331A',
+        'on-sev-low-container': '#BBF7D0',
+        'sev-info': '#475569',
+        'on-sev-info': '#FFFFFF',
+        'sev-info-container': '#1E293B',
+        'on-sev-info-container': '#CBD5E1',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#00687A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#57DFFE',
+        'light-on-secondary-container': '#006172',
+        'light-tertiary': '#632ECD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D4CE7',
+        'light-on-tertiary-container': '#F6EDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#151B2B',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D4D9EF',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EAEDFF',
+        'light-surface-container-high': '#E2E7FD',
+        'light-surface-container-highest': '#DDE2F8',
+        'light-on-surface': '#151B2B',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#4CD7F6',
+        'dark-on-secondary': '#003640',
+        'dark-secondary-container': '#03B5D3',
+        'dark-on-secondary-container': '#00424E',
+        'dark-tertiary': '#D0BCFF',
+        'dark-on-tertiary': '#3C0091',
+        'dark-tertiary-container': '#7D4CE7',
+        'dark-on-tertiary-container': '#F6EDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1322',
+        'dark-on-background': '#DDE2F8',
+        'dark-surface': '#0D1322',
+        'dark-surface-dim': '#080E1D',
+        'dark-surface-bright': '#33394A',
+        'dark-surface-container-lowest': '#080E1D',
+        'dark-surface-container-low': '#151B2B',
+        'dark-surface-container': '#191F2F',
+        'dark-surface-container-high': '#242A3A',
+        'dark-surface-container-highest': '#2F3445',
+        'dark-on-surface': '#DDE2F8',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-lift': '220ms',
+        'surface-enter': '600ms',
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'hover-lift': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-lift': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <style data-stitch-original-href="cf0186178bf035f1===../../styles.css">/* VAI.AI Shared Styles — Design-Stage Prototype */
+:root {
+  --bg-base: #0D1322;
+  --bg-lowest: #080E1D;
+  --bg-low: #151B2B;
+  --bg-card: #191F2F;
+  --bg-elevated: #242A3A;
+  --border-subtle: rgba(141, 144, 160, 0.22);
+  --primary-blue: #2563EB;
+  --live-cyan: #4CD7F6;
+  --stage-ai: #8B5CF6;
+  --stage-tool: #0EA5E9;
+  --stage-human: #14B8A6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-base);
+  color: #DDE2F8;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--bg-base);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37, 99, 235, 0.14), transparent),
+    linear-gradient(to right, rgba(141, 144, 160, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(141, 144, 160, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Subtle glass card */
+.vai-glass {
+  background: rgba(25, 31, 47, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Hero Radar Sweep — single ambient loop in hero viewport, transform/opacity only */
+@keyframes vai-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vai-radar-arm {
+  transform-origin: center center;
+  animation: vai-radar-sweep 9s linear infinite;
+  will-change: transform;
+}
+
+/* Scroll reveal — transform & opacity only */
+.vai-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 600ms cubic-bezier(0.2, 0, 0, 1), transform 600ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.vai-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Interactive card lift — transform & opacity only */
+.vai-card-lift {
+  transition: transform 220ms ease-out, border-color 220ms ease-out;
+}
+
+.vai-card-lift:hover {
+  transform: translateY(-3px);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .vai-radar-arm {
+    animation: none;
+  }
+  .vai-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .vai-card-lift:hover {
+    transform: none;
+  }
+}
+</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-screen antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <!-- Persistent Design-Stage Disclaimer Banner -->
+  <div class="w-full bg-dark-surface-container-lowest border-b border-dark-outline-variant px-4 py-2">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span data-component-id="badge-demo-global" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-[14px] text-dark-secondary" aria-hidden="true">science</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Demonstration data · Design-stage prototype</span>
+      </span>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">
+        Authorized targets only · AI assists, human verifies
+      </span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 vai-glass border-b border-dark-outline-variant">
+    <nav aria-label="Primary navigation" class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary rounded">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWVSl7Cn_C6JTdaOuWUKb9JTI7XdkMGU2FvwnlfFphBNd1IlYBjhYpTQ5OM5465U4NC7CMQG8ep6T2A1Iwup1PdI9wYGUdaQczd3vCquwLa3yhyXgtINpqXLGC20ORTM3Y0Gv4IYno9P1jEr22zKGHrSCpuSWjGIwo6q0au7mRkSlNNqHfOq6GQ281fxcJzlLHc4qwjKJSZJ-85JrqlFTAREDfKzUpH0-jB4X6K1bMqKnn7oxFHHtCsQ" alt="VAI.AI Shield Logo" class="w-10 h-10 rounded object-cover border border-dark-outline-variant" data-stitch-original-src="043cf0baa7cdbe0a===../../uploads/futuristic-vai-ai-shield-logo-0a7dff.png">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface tracking-tight">VAI.AI</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary">SCAN • ANALYZE • STAY SECURE</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary rounded">Features</a>
+        <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary rounded">How It Works</a>
+        <a href="#technology" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary rounded">Technology</a>
+        <a href="../dashboard/Dashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary rounded">Dashboard</a>
+      </div>
+
+      <div class="hidden md:flex items-center gap-3">
+        <button type="button" data-illustrative-trigger data-component-id="button-get-started-illustrative" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg vai-card-lift focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+          <span data-design-text-token="label-lg">Get Started</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md px-2 py-0.5 rounded-full bg-dark-surface-container-lowest text-dark-on-surface-variant border border-dark-outline-variant">Illustrative</span>
+        </button>
+      </div>
+
+      <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-4 py-4">
+      <div class="flex flex-col gap-2">
+        <a href="#features" class="min-h-[44px] flex items-center px-3 rounded font-label text-label-lg text-dark-on-surface hover:bg-dark-surface-container">Features</a>
+        <a href="#how-it-works" class="min-h-[44px] flex items-center px-3 rounded font-label text-label-lg text-dark-on-surface hover:bg-dark-surface-container">How It Works</a>
+        <a href="#technology" class="min-h-[44px] flex items-center px-3 rounded font-label text-label-lg text-dark-on-surface hover:bg-dark-surface-container">Technology</a>
+        <a href="../dashboard/Dashboard.html" class="min-h-[44px] flex items-center px-3 rounded font-label text-label-lg text-dark-on-surface hover:bg-dark-surface-container">Dashboard</a>
+        <button type="button" data-illustrative-trigger class="min-h-[44px] flex items-center justify-between px-3 rounded bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-lg text-dark-on-surface">
+          <span>Get Started</span>
+          <span class="font-label text-label-md text-dark-on-surface-variant">Illustrative</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Illustrative Shell Toast -->
+  <div id="illustrative-toast" role="status" class="hidden fixed bottom-5 right-5 z-50 max-w-sm p-4 rounded-md bg-dark-surface-container-high border border-dark-outline-variant shadow-lg">
+    <div class="flex items-start gap-3">
+      <span class="material-symbols-outlined text-[20px] text-dark-secondary shrink-0" aria-hidden="true">info</span>
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Illustrative control</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+          Account onboarding is a non-functional shell in this design-stage prototype. Use Explore Dashboard to inspect the system screens.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION (Focal Point: Radar Sweep + Floating Dashboard Preview) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-16 lg:pt-20 lg:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Copy -->
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-tool-container text-on-stage-tool-container border border-stage-tool/40">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shield_lock</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Authorized Targets Only</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-human-container text-on-stage-human-container border border-stage-human/40">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Human-Verified Results</span>
+            </span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+            Smarter Security Assessment Through AI-Assisted Analysis
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            VAI.AI pairs trusted security tools—Subfinder, Amass, httpx, Katana, Nmap, and Nuclei—with five advisory LLM modules that prioritize targets, suggest templates, and organize findings for human verification.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="../dashboard/Dashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 min-h-[44px] px-5 py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg vai-card-lift focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+              <span data-design-text-token="label-lg">Explore Dashboard</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#how-it-works" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 min-h-[44px] px-5 py-3 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg vai-card-lift focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+              <span data-design-text-token="label-lg">Discover How It Works</span>
+            </a>
+          </div>
+
+          <p data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">
+            Proposed system architecture · Design-stage prototype using illustrative .test &amp; DVWA lab data
+          </p>
+        </div>
+
+        <!-- Signature Moment 1: Hero Radar + Floating Dashboard Preview -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative p-6 rounded-lg bg-dark-surface-container-lowest border border-dark-outline-variant overflow-hidden">
+            <!-- Radar SVG (single ambient loop in viewport) -->
+            <div class="flex items-center justify-center py-4">
+              <svg viewBox="0 0 320 320" class="w-64 h-64 sm:w-72 sm:h-72" role="img" aria-label="Illustrative target scope radar visualization">
+                <defs>
+                  <linearGradient id="radarSweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#4CD7F6" stop-opacity="0.32"></stop>
+                    <stop offset="100%" stop-color="#2563EB" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Concentric Scope Rings -->
+                <circle cx="160" cy="160" r="140" fill="none" stroke="#434655" stroke-width="1" stroke-dasharray="4 4"></circle>
+                <circle cx="160" cy="160" r="98" fill="none" stroke="#434655" stroke-width="1"></circle>
+                <circle cx="160" cy="160" r="56" fill="none" stroke="#434655" stroke-width="1"></circle>
+                <line x1="20" y1="160" x2="300" y2="160" stroke="#434655" stroke-width="1" stroke-opacity="0.5"></line>
+                <line x1="160" y1="20" x2="160" y2="300" stroke="#434655" stroke-width="1" stroke-opacity="0.5"></line>
+
+                <!-- Rotating Sweep Arm (transform only) -->
+                <g class="vai-radar-arm" style="transform-box: fill-box; transform-origin: center;">
+                  <path d="M160,160 L160,20 A140,140 0 0,1 281,90 Z" fill="url(#radarSweepGrad)"></path>
+                  <line x1="160" y1="160" x2="160" y2="20" stroke="#4CD7F6" stroke-width="1.5"></line>
+                </g>
+
+                <!-- Orbiting Scoped Target Nodes -->
+                <circle cx="160" cy="160" r="7" fill="#2563EB"></circle>
+                <circle cx="222" cy="88" r="5" fill="#0EA5E9"></circle>
+                <circle cx="96" cy="120" r="5" fill="#8B5CF6"></circle>
+                <circle cx="215" cy="218" r="5" fill="#14B8A6"></circle>
+              </svg>
+            </div>
+
+            <!-- Floating Dashboard Preview Card -->
+            <div class="vai-glass rounded-md p-4 flex flex-col gap-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dark-outline-variant pb-2.5">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">sensors</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">Illustrative Scan Preview (Demo)</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">example-target.test</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="p-3 rounded bg-stage-ai-container/40 border border-stage-ai/40 flex flex-col gap-1">
+                  <div class="flex items-center gap-1.5 text-on-stage-ai-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">AI-suggested</span>
+                  </div>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Exposed configuration file</span>
+                </div>
+
+                <div class="p-3 rounded bg-stage-human-container/40 border border-stage-human/40 flex flex-col gap-1">
+                  <div class="flex items-center gap-1.5 text-on-stage-human-container">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Human status</span>
+                  </div>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Pending verification</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES (Bento Grid) -->
+    <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-dark-outline-variant">
+      <div class="max-w-2xl mb-10 vai-reveal">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mb-3 text-balance">
+          Built around proven tools, guided by bounded AI
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+          Six core capabilities connect deterministic reconnaissance and containerized scanning with plain-language triage and human sign-off.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+        <!-- Bento Featured Card (2 cols on lg) -->
+        <article class="lg:col-span-2 p-6 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-4 vai-reveal vai-card-lift">
+          <div class="flex items-center justify-between gap-3">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-tool-container text-on-stage-tool-container border border-stage-tool/40">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">terminal</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Tool Execution</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Subfinder · Amass · httpx · Katana</span>
+          </div>
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mb-2">Intelligent Reconnaissance</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Discovers subdomains, checks live web servers, fingerprints technologies (nginx, Apache, PHP, MySQL, WordPress), and crawls endpoints strictly within backend-verified scope.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="p-6 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-4 vai-reveal vai-card-lift">
+          <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-ai-container text-on-stage-ai-container border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">AI Advisory</span>
+          </span>
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mb-2">AI-Assisted Scan Planning</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Recon Decision Engine and Scan Strategist pick high-value hosts and plan Nmap ports and Nuclei categories at low request rates.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="p-6 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-4 vai-reveal vai-card-lift">
+          <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-ai-container text-on-stage-ai-container border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">code</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Human Gate on Drafts</span>
+          </span>
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mb-2">Smart Template Selection</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Template Selector matches detected stacks to existing Nuclei templates. Template Generator drafts YAML only when needed—never run without human approval.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="p-6 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-4 vai-reveal vai-card-lift">
+          <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-tool-container text-on-stage-tool-container border border-stage-tool/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">deployed_code</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Docker Isolation</span>
+          </span>
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mb-2">Vulnerability Detection via Nmap and Nuclei</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Executes port discovery and template checks inside isolated Docker containers while showing illustrative scan progress on the dashboard.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="p-6 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-4 vai-reveal vai-card-lift">
+          <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-ai-container text-on-stage-ai-container border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">sort</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">AI Advisory</span>
+          </span>
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mb-2">Intelligent Finding Triage</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Groups duplicate findings, suggests priority, explains technical issues in plain words, and flags items needing manual checks.
+            </p>
+          </div>
+        </article>
+
+        <!-- Bento Wide Card (3 cols on lg) -->
+        <article class="md:col-span-2 lg:col-span-3 p-6 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-6 vai-reveal vai-card-lift">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-human-container text-on-stage-human-container border border-stage-human/40">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Human Review</span>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Human-Verified Reports</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              A person reviews every finding (Confirmed, False positive, Needs manual check, or Pending) before exporting structured HTML, PDF, or JSON assessment reports.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1.5 rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface">HTML</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1.5 rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface">PDF</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1.5 rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface">JSON</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (Signature Moment 2: Living 8-Stage Pipeline + 5 AI Modules) -->
+    <section id="how-it-works" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-dark-outline-variant">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 vai-reveal">
+        <div class="max-w-2xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mb-3">
+            The 8-Stage Assessment Pipeline
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant">
+            Every stage has a strict boundary: tools execute, AI advises, and humans approve.
+          </p>
+        </div>
+
+        <!-- Stage-Type Colour Legend -->
+        <div class="flex flex-wrap items-center gap-3" aria-label="Stage type colour legend">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-ai-container text-on-stage-ai-container border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">AI (Violet)</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-tool-container text-on-stage-tool-container border border-stage-tool/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">terminal</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tools (Cyan-Blue)</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-human-container text-on-stage-human-container border border-stage-human/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Human (Teal)</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 8 Stages Grid -->
+      <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 vai-reveal">
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-human/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 1</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-human-container text-on-stage-human-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+              <span>Human + System</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Target &amp; Scope</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Authorized target entered; backend rejects anything out of scope.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-tool/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 2</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-tool-container text-on-stage-tool-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">terminal</span>
+              <span>Tools</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Reconnaissance</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Subfinder, Amass (subdomains), httpx (live hosts, technologies), Katana (crawl).</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-ai/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 3</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-ai-container text-on-stage-ai-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span>AI</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Recon Decision Engine</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Picks hosts and pages worth deeper testing.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-ai/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 4</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-ai-container text-on-stage-ai-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span>AI</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Scan Strategist</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Plans Nmap ports and Nuclei categories at low request rates.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-ai/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 5</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-ai-container text-on-stage-ai-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span>AI</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Templates: Selector + Generator</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Selector picks existing Nuclei templates; Generator drafts a new one for human approval before use.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-tool/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 6</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-tool-container text-on-stage-tool-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">terminal</span>
+              <span>Tools</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Scanning</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Nmap and Nuclei in Docker containers; progress streams to the dashboard.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-ai/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 7</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-ai-container text-on-stage-ai-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span>AI</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Finding Triage</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Groups duplicates, suggests priority, explains simply, flags findings needing manual checks.</p>
+        </li>
+
+        <li class="p-5 rounded-md bg-dark-surface-container-low border border-stage-human/40 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Stage 8</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stage-human-container text-on-stage-human-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+              <span>Human</span>
+            </span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Human Review &amp; Reports</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">A person checks findings; export HTML, PDF, JSON.</p>
+        </li>
+      </ol>
+
+      <!-- 5 AI Modules Summary Strip -->
+      <div class="mt-8 p-5 rounded-md bg-dark-surface-container border border-dark-outline-variant vai-reveal">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Five Advisory AI Modules</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-stage-ai-container">AI suggests · Human decides</span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-stage-ai-container text-on-stage-ai-container font-label text-label-md border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Recon Decision Engine
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-stage-ai-container text-on-stage-ai-container font-label text-label-md border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Scan Strategist
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-stage-ai-container text-on-stage-ai-container font-label text-label-md border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Template Selector
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-stage-ai-container text-on-stage-ai-container font-label text-label-md border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Template Generator
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-stage-ai-container text-on-stage-ai-container font-label text-label-md border border-stage-ai/40">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Finding Triage
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY STACK -->
+    <section id="technology" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-dark-outline-variant">
+      <div class="max-w-2xl mb-10 vai-reveal">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mb-3">
+          Proposed Architecture Stack
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant">
+          Containerized security tooling orchestrated by FastAPI, REST APIs, and SQLAlchemy.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 vai-reveal">
+        <div class="p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary uppercase tracking-wider mb-3">Frontend &amp; API</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">React, TypeScript, Tailwind CSS, REST APIs</p>
+        </div>
+        <div class="p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary uppercase tracking-wider mb-3">Backend &amp; Tasks</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Python, FastAPI, asyncio background tasks (Celery + Redis optional)</p>
+        </div>
+        <div class="p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary uppercase tracking-wider mb-3">Recon &amp; Scanning</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Subfinder, Amass, httpx, Katana, Nmap, Nuclei</p>
+        </div>
+        <div class="p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary uppercase tracking-wider mb-3">AI, Data &amp; Containers</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">OpenAI / Claude API, SQLAlchemy, SQLite (dev) / PostgreSQL (prod), Docker + Docker Compose</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY AI-ASSISTED SECURITY & SAFETY CONTROLS -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-dark-outline-variant">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Literature Figures -->
+        <div class="lg:col-span-6 flex flex-col gap-5 vai-reveal">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary">From published research, not results of this project</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-2">
+              Why AI Assists—Never Replaces—Human Review
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-primary tabular-nums">Up to 13%</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+                Best agent exploited only up to 13% of real critical vulnerabilities [9].
+              </p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">CVE-Bench [9], 2025 · Published research</span>
+            </div>
+
+            <div class="p-5 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-primary tabular-nums">69 of 132</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+                Only 69 of 132 reported successful runs had proper evidence [10].
+              </p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Failure study [10], 2026 · Published research</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Safety Controls -->
+        <div class="lg:col-span-6 p-6 rounded-md bg-dark-surface-container-low border border-stage-human/40 flex flex-col gap-4 vai-reveal">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px] text-stage-human" aria-hidden="true">verified_user</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Built-in Safety &amp; Ethical Controls</h3>
+          </div>
+          <ul class="flex flex-col gap-3">
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[18px] text-stage-human mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Written permission required; scope checked in backend code before every tool runs.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[18px] text-stage-human mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Low request rates; no destructive or DoS testing.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[18px] text-stage-human mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Target content is treated as data, never instructions.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[18px] text-stage-human mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">If real passwords or personal data appear, testing stops and the data is not kept.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[18px] text-stage-human mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Practice on lab targets such as DVWA.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-dark-outline-variant">
+      <div class="p-8 sm:p-10 rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-6 vai-reveal">
+        <div class="max-w-xl">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface mb-2">
+            Inspect the Design-Stage Prototype
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Walk through the dashboard, authorized scan configuration, live triage view, AI module inspector, and report preview using demonstration data.
+          </p>
+        </div>
+        <a href="../dashboard/Dashboard.html" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg vai-card-lift shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+          <span data-design-text-token="label-lg">Explore Dashboard</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest py-10 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-1.5">
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">VAI.AI · SCAN • ANALYZE • STAY SECURE</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+          Academic DTI project · Trinity Academy of Engineering, Pune · Design stage
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">
+          Guide: Prof. Anita A. Patil · Team: [Student Name 1], [Student Name 2], [Student Name 3], [Student Name 4], [Student Name 5]
+        </p>
+      </div>
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-[14px] text-dark-secondary" aria-hidden="true">science</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Demonstration data · Design-stage prototype</span>
+      </span>
+    </div>
+  </footer>
+
+  <script data-stitch-original-src="ea959cbc98dfc34a===../../data.js">/* VAI.AI Demonstration Data — Design-Stage Prototype (No real scan results or CVEs) */
+window.VAI_DATA = {
+  brand: {
+    name: "VAI.AI",
+    tagline: "SCAN • ANALYZE • STAY SECURE",
+    demoBadge: "Demonstration data · Design-stage prototype",
+    footerCredit: "Academic DTI project · Trinity Academy of Engineering, Pune · Design stage",
+    guide: "Prof. Anita A. Patil",
+    students: [
+      "[Student Name 1]",
+      "[Student Name 2]",
+      "[Student Name 3]",
+      "[Student Name 4]",
+      "[Student Name 5]"
+    ]
+  },
+
+  stages: [
+    {
+      step: 1,
+      name: "Target & Scope",
+      actor: "human + system",
+      stageType: "human",
+      summary: "Authorized target entered; backend rejects anything out of scope."
+    },
+    {
+      step: 2,
+      name: "Reconnaissance",
+      actor: "tools",
+      stageType: "tool",
+      summary: "Subfinder, Amass (subdomains), httpx (live hosts, technologies), Katana (crawl)."
+    },
+    {
+      step: 3,
+      name: "Recon Decision Engine",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Picks hosts and pages worth deeper testing."
+    },
+    {
+      step: 4,
+      name: "Scan Strategist",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Plans Nmap ports and Nuclei categories at low request rates."
+    },
+    {
+      step: 5,
+      name: "Templates: Selector + Generator",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Selector picks existing Nuclei templates by detected technology; Generator drafts a new one if none fits, which a human must review before use."
+    },
+    {
+      step: 6,
+      name: "Scanning",
+      actor: "tools",
+      stageType: "tool",
+      summary: "Nmap and Nuclei in Docker containers; progress streams to the dashboard."
+    },
+    {
+      step: 7,
+      name: "Finding Triage",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Groups duplicates, suggests priority, explains simply, flags findings needing manual checks."
+    },
+    {
+      step: 8,
+      name: "Human Review & Reports",
+      actor: "human",
+      stageType: "human",
+      summary: "A person checks findings; export HTML, PDF, JSON."
+    }
+  ],
+
+  aiModules: [
+    {
+      id: "recon-decision-engine",
+      name: "Recon Decision Engine",
+      stage: "Stage 3",
+      role: "Prioritizes live hosts and crawled endpoints from Subfinder, Amass, httpx, and Katana summaries.",
+      constraint: "Advisory only — cannot expand target scope."
+    },
+    {
+      id: "scan-strategist",
+      name: "Scan Strategist",
+      stage: "Stage 4",
+      role: "Plans Nmap port ranges and Nuclei template categories at low request rates.",
+      constraint: "No aggressive, destructive, or DoS profiles."
+    },
+    {
+      id: "template-selector",
+      name: "Template Selector",
+      stage: "Stage 5",
+      role: "Matches detected technologies (such as WordPress or nginx) to existing Nuclei templates.",
+      constraint: "Selects only from verified template library."
+    },
+    {
+      id: "template-generator",
+      name: "Template Generator",
+      stage: "Stage 5",
+      role: "Drafts a candidate YAML template when no existing template fits a detected pattern.",
+      constraint: "Draft: human approval required before use. Never runs automatically."
+    },
+    {
+      id: "finding-triage",
+      name: "Finding Triage",
+      stage: "Stage 7",
+      role: "Groups duplicate outputs, suggests priority, writes plain-language explanations, and flags manual checks.",
+      constraint: "Human reviewer assigns final status."
+    }
+  ],
+
+  targets: [
+    { host: "example-target.test", tech: ["nginx", "PHP"], status: "Live (Demo)" },
+    { host: "app.example-target.test", tech: ["Apache", "WordPress", "MySQL"], status: "Live (Demo)" },
+    { host: "api.example-target.test", tech: ["nginx", "PHP"], status: "Live (Demo)" },
+    { host: "dvwa.lab.test", tech: ["Apache", "PHP", "MySQL"], status: "Lab Target (Demo)" }
+  ],
+
+  sampleCounters: {
+    scans: 4,
+    targets: 4,
+    findings: 6,
+    pendingReviews: 3
+  },
+
+  findings: [
+    {
+      id: "F-DEMO-01",
+      title: "Sample critical configuration exposure",
+      severity: "Critical",
+      asset: "api.example-target.test",
+      humanStatus: "Pending",
+      aiSuggestedPriority: "Critical",
+      description: "Illustrative critical-severity entry showing how high-impact exposures are surfaced for immediate human verification.",
+      evidence: "GET /config/backup.json -> 200 OK (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Exposed administrative or credential configuration file can allow unauthorized system access if confirmed.",
+      remediation: "Remove public access to configuration paths and rotate any exposed secrets after human confirmation."
+    },
+    {
+      id: "F-DEMO-02",
+      title: "Exposed configuration file",
+      severity: "High",
+      asset: "api.example-target.test",
+      humanStatus: "Confirmed",
+      aiSuggestedPriority: "High",
+      description: "Publicly reachable environment configuration file detected during scoped Nuclei check.",
+      evidence: "GET /.env -> 200 OK (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Environment files often store database connection strings or API keys and should never be served over HTTP.",
+      remediation: "Block dotfile access at the nginx server block and relocate environment variables outside the web root."
+    },
+    {
+      id: "F-DEMO-03",
+      title: "Directory listing enabled",
+      severity: "Medium",
+      asset: "app.example-target.test",
+      humanStatus: "Needs manual check",
+      aiSuggestedPriority: "Medium",
+      description: "Web server returns an auto-generated index of files under /uploads/.",
+      evidence: "GET /uploads/ -> Index of /uploads (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Directory browsing reveals internal file names and backups; flagged for human check to verify sensitivity.",
+      remediation: "Disable autoindex in Apache/nginx configuration for public directories."
+    },
+    {
+      id: "F-DEMO-04",
+      title: "Reflected input in search parameter on lab target",
+      severity: "Medium",
+      asset: "dvwa.lab.test",
+      humanStatus: "Pending",
+      aiSuggestedPriority: "Medium",
+      description: "Query parameter value echoed in HTML response on the deliberately vulnerable DVWA lab target.",
+      evidence: "GET /search?q=test_probe -> reflected in response body (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Unescaped user input in HTML output may indicate cross-site scripting risk; requires human verification.",
+      remediation: "Apply context-aware output encoding before rendering user-supplied query parameters."
+    },
+    {
+      id: "F-DEMO-05",
+      title: "Missing security headers",
+      severity: "Low",
+      asset: "example-target.test",
+      humanStatus: "Confirmed",
+      aiSuggestedPriority: "Low",
+      description: "Response omits Content-Security-Policy and X-Frame-Options headers.",
+      evidence: "HTTP/1.1 200 OK — missing CSP, X-Frame-Options (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Missing defence-in-depth headers increases exposure to clickjacking and script injection.",
+      remediation: "Configure standard security response headers at the reverse proxy layer."
+    },
+    {
+      id: "F-DEMO-06",
+      title: "Server version disclosed",
+      severity: "Informational",
+      asset: "example-target.test",
+      humanStatus: "False positive",
+      aiSuggestedPriority: "Informational",
+      description: "HTTP Server header includes web server software version banner.",
+      evidence: "Server: nginx/1.x (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Version banners help fingerprint software; marked informational for low-priority hygiene.",
+      remediation: "Set server_tokens off in nginx if banner minimization is desired."
+    }
+  ],
+
+  draftTemplateYaml: `id: draft-missing-security-headers
+info:
+  name: Missing Security Headers Check (Draft)
+  author: vai-ai-template-generator
+  severity: low
+  description: >
+    Draft: human approval required before use.
+    Checks whether key defensive HTTP headers are absent.
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}"
+    matchers:
+      - type: word
+        part: header
+        words:
+          - "Content-Security-Policy"
+        negative: true`,
+
+  researchFigures: [
+    {
+      stat: "Up to 13%",
+      text: "Best agent exploited only up to 13% of real critical vulnerabilities [9].",
+      source: "CVE-Bench [9], 2025 — From published research, not results of this project"
+    },
+    {
+      stat: "69 of 132",
+      text: "Only 69 of 132 reported successful runs had proper evidence [10].",
+      source: "Failure study [10], 2026 — From published research, not results of this project"
+    }
+  ],
+
+  techStack: [
+    { group: "Frontend", items: ["React", "TypeScript", "Tailwind CSS"] },
+    { group: "Backend & API", items: ["Python", "FastAPI", "REST APIs"] },
+    { group: "Reconnaissance", items: ["Subfinder", "Amass", "httpx", "Katana"] },
+    { group: "Assessment", items: ["Nmap", "Nuclei"] },
+    { group: "AI Layer", items: ["OpenAI / Claude API"] },
+    { group: "Data & Tasks", items: ["SQLAlchemy", "SQLite (dev) / PostgreSQL (prod)", "asyncio background tasks", "Celery + Redis (optional)"] },
+    { group: "Containers", items: ["Docker", "Docker Compose"] }
+  ],
+
+  safetyControls: [
+    "Written permission required; scope checked in backend code before every tool runs.",
+    "Low request rates; no destructive or DoS testing.",
+    "Target content is treated as data, never instructions.",
+    "If real passwords or personal data appear, testing stops and the data is not kept.",
+    "Practice on lab targets such as DVWA."
+  ]
+};
+</script>
+  <script data-stitch-original-src="15fe4d58f0bcca2e===../../app.js">/* VAI.AI Shared Frontend Logic — Design-Stage Prototype */
+(function () {
+  function initReveals() {
+    var reveals = document.querySelectorAll('.vai-reveal');
+    if (!reveals.length) return;
+
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion || !('IntersectionObserver' in window)) {
+      reveals.forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    reveals.forEach(function (el, idx) {
+      var delay = Math.min((idx % 4) * 70, 240);
+      el.style.transitionDelay = delay + 'ms';
+      observer.observe(el);
+    });
+  }
+
+  function initMobileMenu() {
+    var toggleBtn = document.getElementById('mobile-menu-toggle');
+    var mobileNav = document.getElementById('mobile-nav-drawer');
+    if (!toggleBtn || !mobileNav) return;
+
+    toggleBtn.addEventListener('click', function () {
+      var isHidden = mobileNav.classList.contains('hidden');
+      mobileNav.classList.toggle('hidden', !isHidden);
+      toggleBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+  }
+
+  function initIllustrativeButtons() {
+    var buttons = document.querySelectorAll('[data-illustrative-trigger]');
+    var toast = document.getElementById('illustrative-toast');
+    if (!buttons.length || !toast) return;
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        toast.classList.remove('hidden');
+        clearTimeout(toast._hideTimer);
+        toast._hideTimer = setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3500);
+      });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initReveals();
+    initMobileMenu();
+    initIllustrativeButtons();
+  });
+})();
+</script>
+
+
+</body></html>

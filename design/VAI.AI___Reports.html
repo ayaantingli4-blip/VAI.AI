@@ -1,0 +1,939 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports — VAI.AI Assessment Reports</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c63a851e7350bcf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'stage-ai': '#8B5CF6',
+        'on-stage-ai': '#0F0F0F',
+        'stage-ai-container': '#231446',
+        'on-stage-ai-container': '#E9DDFF',
+        'stage-tool': '#0EA5E9',
+        'on-stage-tool': '#001F2A',
+        'stage-tool-container': '#0C2D42',
+        'on-stage-tool-container': '#BAE6FD',
+        'stage-human': '#14B8A6',
+        'on-stage-human': '#00201C',
+        'stage-human-container': '#0B3330',
+        'on-stage-human-container': '#CCFBF1',
+        'sev-critical': '#DC2626',
+        'on-sev-critical': '#FFFFFF',
+        'sev-critical-container': '#3B1115',
+        'on-sev-critical-container': '#FECACA',
+        'sev-high': '#F97316',
+        'on-sev-high': '#1F0D00',
+        'sev-high-container': '#3B1E0A',
+        'on-sev-high-container': '#FED7AA',
+        'sev-medium': '#EAB308',
+        'on-sev-medium': '#1F1800',
+        'sev-medium-container': '#362B07',
+        'on-sev-medium-container': '#FEF08A',
+        'sev-low': '#22C55E',
+        'on-sev-low': '#00210B',
+        'sev-low-container': '#0C331A',
+        'on-sev-low-container': '#BBF7D0',
+        'sev-info': '#475569',
+        'on-sev-info': '#FFFFFF',
+        'sev-info-container': '#1E293B',
+        'on-sev-info-container': '#CBD5E1',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#00687A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#57DFFE',
+        'light-on-secondary-container': '#006172',
+        'light-tertiary': '#632ECD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D4CE7',
+        'light-on-tertiary-container': '#F6EDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#151B2B',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D4D9EF',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EAEDFF',
+        'light-surface-container-high': '#E2E7FD',
+        'light-surface-container-highest': '#DDE2F8',
+        'light-on-surface': '#151B2B',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#4CD7F6',
+        'dark-on-secondary': '#003640',
+        'dark-secondary-container': '#03B5D3',
+        'dark-on-secondary-container': '#00424E',
+        'dark-tertiary': '#D0BCFF',
+        'dark-on-tertiary': '#3C0091',
+        'dark-tertiary-container': '#7D4CE7',
+        'dark-on-tertiary-container': '#F6EDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1322',
+        'dark-on-background': '#DDE2F8',
+        'dark-surface': '#0D1322',
+        'dark-surface-dim': '#080E1D',
+        'dark-surface-bright': '#33394A',
+        'dark-surface-container-lowest': '#080E1D',
+        'dark-surface-container-low': '#151B2B',
+        'dark-surface-container': '#191F2F',
+        'dark-surface-container-high': '#242A3A',
+        'dark-surface-container-highest': '#2F3445',
+        'dark-on-surface': '#DDE2F8',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-lift': '220ms',
+        'surface-enter': '600ms',
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'hover-lift': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-lift': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <style data-stitch-original-href="cf0186178bf035f1===../../styles.css">/* VAI.AI Shared Styles — Design-Stage Prototype */
+:root {
+  --bg-base: #0D1322;
+  --bg-lowest: #080E1D;
+  --bg-low: #151B2B;
+  --bg-card: #191F2F;
+  --bg-elevated: #242A3A;
+  --border-subtle: rgba(141, 144, 160, 0.22);
+  --primary-blue: #2563EB;
+  --live-cyan: #4CD7F6;
+  --stage-ai: #8B5CF6;
+  --stage-tool: #0EA5E9;
+  --stage-human: #14B8A6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-base);
+  color: #DDE2F8;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--bg-base);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37, 99, 235, 0.14), transparent),
+    linear-gradient(to right, rgba(141, 144, 160, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(141, 144, 160, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Subtle glass card */
+.vai-glass {
+  background: rgba(25, 31, 47, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Hero Radar Sweep — single ambient loop in hero viewport, transform/opacity only */
+@keyframes vai-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vai-radar-arm {
+  transform-origin: center center;
+  animation: vai-radar-sweep 9s linear infinite;
+  will-change: transform;
+}
+
+/* Scroll reveal — transform & opacity only */
+.vai-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 600ms cubic-bezier(0.2, 0, 0, 1), transform 600ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.vai-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Interactive card lift — transform & opacity only */
+.vai-card-lift {
+  transition: transform 220ms ease-out, border-color 220ms ease-out;
+}
+
+.vai-card-lift:hover {
+  transform: translateY(-3px);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .vai-radar-arm {
+    animation: none;
+  }
+  .vai-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .vai-card-lift:hover {
+    transform: none;
+  }
+}
+</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-screen antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent App Sidebar (Desktop) -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:w-64 lg:shrink-0 lg:flex-col bg-dark-surface-container-lowest border-r border-dark-outline-variant min-h-screen">
+      <div class="p-5 border-b border-dark-outline-variant flex items-center justify-between gap-3">
+        <a href="../landing/Landing.html" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-secondary rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWVSl7Cn_C6JTdaOuWUKb9JTI7XdkMGU2FvwnlfFphBNd1IlYBjhYpTQ5OM5465U4NC7CMQG8ep6T2A1Iwup1PdI9wYGUdaQczd3vCquwLa3yhyXgtINpqXLGC20ORTM3Y0Gv4IYno9P1jEr22zKGHrSCpuSWjGIwo6q0au7mRkSlNNqHfOq6GQ281fxcJzlLHc4qwjKJSZJ-85JrqlFTAREDfKzUpH0-jB4X6K1bMqKnn7oxFHHtCsQ" alt="VAI.AI Shield Logo" class="w-9 h-9 rounded object-cover border border-dark-outline-variant" data-stitch-original-src="043cf0baa7cdbe0a===../../uploads/futuristic-vai-ai-shield-logo-0a7dff.png">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">VAI.AI</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary">SCAN • ANALYZE • STAY SECURE</span>
+          </div>
+        </a>
+      </div>
+
+      <nav aria-label="Workspace navigation" class="flex-1 p-4 flex flex-col gap-1.5">
+        <a href="../dashboard/Dashboard.html" class="min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg">Overview</span>
+        </a>
+        <a href="../scan-config/ScanConfig.html" class="min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">radar</span>
+          <span data-design-text-token="label-lg">New Scan</span>
+        </a>
+        <a href="../live-results/LiveResults.html" class="min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bug_report</span>
+          <span data-design-text-token="label-lg">Live Results</span>
+        </a>
+        <a href="../ai-insights/AIInsights.html" class="min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="label-lg">AI Insights</span>
+        </a>
+        <a href="../reports/Reports.html" aria-current="page" class="min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
+          <span data-design-text-token="label-lg">Reports</span>
+        </a>
+      </nav>
+
+      <div class="p-4 border-t border-dark-outline-variant flex flex-col gap-2">
+        <button type="button" data-illustrative-trigger class="min-h-[44px] flex items-center justify-between px-3 py-2 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md">
+          <span class="inline-flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </span>
+          <span class="px-1.5 py-0.5 rounded bg-dark-surface-container-high text-dark-on-surface-variant">Illustrative</span>
+        </button>
+        <a href="../landing/Landing.html" class="min-h-[44px] flex items-center gap-2 px-3 py-2 rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Landing</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <header class="sticky top-0 z-30 vai-glass border-b border-dark-outline-variant px-4 sm:px-6 py-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <button id="sidebar-mobile-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+            </button>
+            <span data-component-id="badge-demo-global" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-[14px] text-dark-secondary" aria-hidden="true">science</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Demonstration data · Design-stage prototype</span>
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2.5">
+            <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">search</span>
+              <input type="text" readonly value="Search (Illustrative)" aria-label="Global search illustrative shell" class="bg-transparent border-0 p-0 text-label-md text-dark-on-surface-variant focus:ring-0 w-36 cursor-not-allowed">
+            </div>
+            <button type="button" data-illustrative-trigger aria-label="Notifications (Illustrative)" class="min-h-[44px] px-3 rounded bg-dark-surface-container-low border border-dark-outline-variant inline-flex items-center gap-1.5 text-dark-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications</span>
+              <span class="hidden md:inline">Illustrative</span>
+            </button>
+            <button type="button" data-illustrative-trigger aria-label="User profile (Illustrative)" class="min-h-[44px] px-3 rounded bg-dark-surface-container-low border border-dark-outline-variant inline-flex items-center gap-1.5 text-dark-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_circle</span>
+              <span class="hidden md:inline">Reviewer (Illustrative)</span>
+            </button>
+          </div>
+        </div>
+
+        <nav id="sidebar-mobile-drawer" aria-label="Mobile workspace navigation" class="hidden lg:hidden mt-3 pt-3 border-t border-dark-outline-variant grid grid-cols-2 gap-2">
+          <a href="../dashboard/Dashboard.html" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-surface-container text-dark-on-surface font-label text-label-md">Overview</a>
+          <a href="../scan-config/ScanConfig.html" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-surface-container text-dark-on-surface font-label text-label-md">New Scan</a>
+          <a href="../live-results/LiveResults.html" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-surface-container text-dark-on-surface font-label text-label-md">Live Results</a>
+          <a href="../ai-insights/AIInsights.html" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-surface-container text-dark-on-surface font-label text-label-md">AI Insights</a>
+          <a href="../reports/Reports.html" aria-current="page" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-md">Reports</a>
+          <a href="../landing/Landing.html" class="min-h-[44px] flex items-center gap-2 px-3 rounded bg-dark-surface-container text-dark-on-surface-variant font-label text-label-md">Landing Page</a>
+        </nav>
+      </header>
+
+      <!-- Illustrative Toast -->
+      <div id="illustrative-toast" role="status" class="hidden fixed bottom-5 right-5 z-50 max-w-sm p-4 rounded-md bg-dark-surface-container-high border border-dark-outline-variant shadow-lg">
+        <div class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-[20px] text-dark-secondary shrink-0" aria-hidden="true">info</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Illustrative control: export cards and shell actions are visual previews in this design-stage prototype.
+          </p>
+        </div>
+      </div>
+
+      <!-- Main Reports Workspace -->
+      <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 flex flex-col gap-8">
+        <!-- Heading -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-human-container text-on-stage-human-container border border-stage-human/40">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Stage 8 · Human Review &amp; Reports</span>
+              </span>
+            </div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">
+              Assessment Reports (Demo)
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant mt-1 max-w-2xl">
+              Structured 6-section assessment report preview matching Fig. 4.1 of the DTI report. Export cards are visual-only demonstrations.
+            </p>
+          </div>
+        </section>
+
+        <!-- Export Format Cards (Visual Only) -->
+        <section aria-label="Visual-only export formats" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <button type="button" data-illustrative-trigger class="text-left p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex items-center justify-between gap-4 vai-card-lift min-h-[44px]">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Export HTML</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Visual-only · Illustrative</span>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-dark-primary" aria-hidden="true">html</span>
+          </button>
+
+          <button type="button" data-illustrative-trigger class="text-left p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex items-center justify-between gap-4 vai-card-lift min-h-[44px]">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Export PDF</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Visual-only · Illustrative</span>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-dark-primary" aria-hidden="true">picture_as_pdf</span>
+          </button>
+
+          <button type="button" data-illustrative-trigger class="text-left p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex items-center justify-between gap-4 vai-card-lift min-h-[44px]">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Export JSON</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Visual-only · Illustrative</span>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-dark-primary" aria-hidden="true">data_object</span>
+          </button>
+        </section>
+
+        <!-- Report History + 6-Section Assessment Report Preview (Fig. 4.1) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Report History Cards -->
+          <aside class="lg:col-span-4 flex flex-col gap-4">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Report History (Demo)</h2>
+
+            <button type="button" data-report-id="rep-1" class="text-left p-4 rounded-md bg-stage-human-container/30 border-2 border-stage-human flex flex-col gap-2 min-h-[44px] vai-card-lift">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-dark-on-surface">example-target.test</span>
+                <span class="font-label text-label-md text-on-stage-human-container">Active Preview</span>
+              </div>
+              <span class="font-body text-body-md text-dark-on-surface-variant">6 sample findings · 3 pending human review</span>
+            </button>
+
+            <button type="button" data-report-id="rep-2" class="text-left p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-2 min-h-[44px] vai-card-lift">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-dark-on-surface">dvwa.lab.test</span>
+                <span class="font-label text-label-md text-dark-on-surface-variant">Lab Demo</span>
+              </div>
+              <span class="font-body text-body-md text-dark-on-surface-variant">Reflected input &amp; header hygiene checks</span>
+            </button>
+
+            <!-- 8-Stage Pipeline Reference -->
+            <div class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-2">
+              <span class="font-label text-label-md text-dark-secondary">5 AI Modules Used (Advisory)</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant">
+                Recon Decision Engine · Scan Strategist · Template Selector · Template Generator · Finding Triage
+              </p>
+            </div>
+          </aside>
+
+          <!-- 6-Section Assessment Report Preview (Fig. 4.1) -->
+          <article class="lg:col-span-8 p-6 sm:p-8 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-6">
+            <header class="border-b border-dark-outline-variant pb-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 id="report-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">
+                  Assessment Report — example-target.test
+                </h2>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant mt-1">
+                  Proposed design preview (Fig. 4.1) · Demonstration data only, no real measurements
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stage-human-container text-on-stage-human-container border border-stage-human/40 font-label text-label-md">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person_check</span>Human Gate Required
+              </span>
+            </header>
+
+            <!-- 1. Summary -->
+            <section class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">1. Summary</h3>
+              <p id="report-summary-text" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Illustrative assessment summary for authorized targets (example-target.test, app.example-target.test, api.example-target.test, dvwa.lab.test). Trusted tools executed scoped checks; Finding Triage grouped 6 sample findings for human review.
+              </p>
+            </section>
+
+            <!-- 2. Scope and authorization -->
+            <section class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">2. Scope and authorization</h3>
+              <div class="p-4 rounded bg-stage-human-container/25 border border-stage-human/40 flex flex-col gap-1 text-body-md text-dark-on-surface-variant">
+                <span>• Written permission confirmed before execution; scope enforced in backend code before every tool runs.</span>
+                <span>• Low request rates; no aggressive, DoS, destructive, or authenticated scanning; no CVSS scoring.</span>
+              </div>
+            </section>
+
+            <!-- 3. Findings (ranked) -->
+            <section class="flex flex-col gap-3">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">3. Findings (ranked)</h3>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-dark-outline-variant text-label-md text-dark-on-surface-variant">
+                      <th class="py-2 pr-3">Finding (Sample)</th>
+                      <th class="py-2 pr-3">Severity</th>
+                      <th class="py-2 pr-3">Asset</th>
+                      <th class="py-2">Human Review Status</th>
+                    </tr>
+                  </thead>
+                  <tbody class="text-body-md divide-y divide-dark-outline-variant/50">
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Sample critical configuration exposure</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-critical-container text-on-sev-critical-container font-label text-label-md">Critical</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">api.example-target.test</td>
+                      <td class="py-2.5 text-on-stage-human-container">Pending</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Exposed configuration file</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-high-container text-on-sev-high-container font-label text-label-md">High</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">api.example-target.test</td>
+                      <td class="py-2.5 text-on-stage-human-container">Confirmed</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Directory listing enabled</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-medium-container text-on-sev-medium-container font-label text-label-md">Medium</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">app.example-target.test</td>
+                      <td class="py-2.5 text-on-stage-human-container">Needs manual check</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Reflected input in search parameter on lab target</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-medium-container text-on-sev-medium-container font-label text-label-md">Medium</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">dvwa.lab.test</td>
+                      <td class="py-2.5 text-on-stage-human-container">Pending</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Missing security headers</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-low-container text-on-sev-low-container font-label text-label-md">Low</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">example-target.test</td>
+                      <td class="py-2.5 text-on-stage-human-container">Confirmed</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2.5 pr-3 text-dark-on-surface">Server version disclosed</td>
+                      <td class="py-2.5 pr-3"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sev-info-container text-on-sev-info-container font-label text-label-md">Informational</span></td>
+                      <td class="py-2.5 pr-3 font-mono text-mono-sm text-dark-on-surface-variant">example-target.test</td>
+                      <td class="py-2.5 text-dark-on-surface-variant">False positive</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 4. Evidence and explanation -->
+            <section class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">4. Evidence and explanation</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 rounded bg-dark-surface-container border border-dark-outline-variant">
+                  <span class="font-label text-label-md text-dark-on-surface-variant">Evidence Placeholder (Tool Output)</span>
+                  <p class="font-mono text-mono-sm text-dark-secondary mt-1.5">GET /.env -&gt; 200 OK (Demonstration placeholder)</p>
+                </div>
+                <div class="p-4 rounded bg-stage-ai-container/30 border border-stage-ai/40">
+                  <span class="font-label text-label-md text-on-stage-ai-container">AI-Suggested Explanation (Finding Triage)</span>
+                  <p class="font-body text-body-md text-dark-on-surface mt-1.5">Environment files may expose configuration secrets and should not be publicly reachable.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 5. Suggested fix -->
+            <section class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">5. Suggested fix</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Block dotfile access at the web server layer, disable directory autoindex, and configure standard defensive HTTP headers after human confirmation.
+              </p>
+            </section>
+
+            <!-- 6. Human review status -->
+            <section class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">6. Human review status</h3>
+              <div class="p-4 rounded bg-stage-human-container/30 border border-stage-human/40 flex flex-wrap items-center justify-between gap-3">
+                <span class="font-body text-body-md text-dark-on-surface">2 Confirmed · 1 Needs manual check · 1 False positive · 2 Pending</span>
+                <span class="font-label text-label-md text-on-stage-human-container">Human sign-off required before final export</span>
+              </div>
+            </section>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script data-stitch-original-src="ea959cbc98dfc34a===../../data.js">/* VAI.AI Demonstration Data — Design-Stage Prototype (No real scan results or CVEs) */
+window.VAI_DATA = {
+  brand: {
+    name: "VAI.AI",
+    tagline: "SCAN • ANALYZE • STAY SECURE",
+    demoBadge: "Demonstration data · Design-stage prototype",
+    footerCredit: "Academic DTI project · Trinity Academy of Engineering, Pune · Design stage",
+    guide: "Prof. Anita A. Patil",
+    students: [
+      "[Student Name 1]",
+      "[Student Name 2]",
+      "[Student Name 3]",
+      "[Student Name 4]",
+      "[Student Name 5]"
+    ]
+  },
+
+  stages: [
+    {
+      step: 1,
+      name: "Target & Scope",
+      actor: "human + system",
+      stageType: "human",
+      summary: "Authorized target entered; backend rejects anything out of scope."
+    },
+    {
+      step: 2,
+      name: "Reconnaissance",
+      actor: "tools",
+      stageType: "tool",
+      summary: "Subfinder, Amass (subdomains), httpx (live hosts, technologies), Katana (crawl)."
+    },
+    {
+      step: 3,
+      name: "Recon Decision Engine",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Picks hosts and pages worth deeper testing."
+    },
+    {
+      step: 4,
+      name: "Scan Strategist",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Plans Nmap ports and Nuclei categories at low request rates."
+    },
+    {
+      step: 5,
+      name: "Templates: Selector + Generator",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Selector picks existing Nuclei templates by detected technology; Generator drafts a new one if none fits, which a human must review before use."
+    },
+    {
+      step: 6,
+      name: "Scanning",
+      actor: "tools",
+      stageType: "tool",
+      summary: "Nmap and Nuclei in Docker containers; progress streams to the dashboard."
+    },
+    {
+      step: 7,
+      name: "Finding Triage",
+      actor: "AI",
+      stageType: "ai",
+      summary: "Groups duplicates, suggests priority, explains simply, flags findings needing manual checks."
+    },
+    {
+      step: 8,
+      name: "Human Review & Reports",
+      actor: "human",
+      stageType: "human",
+      summary: "A person checks findings; export HTML, PDF, JSON."
+    }
+  ],
+
+  aiModules: [
+    {
+      id: "recon-decision-engine",
+      name: "Recon Decision Engine",
+      stage: "Stage 3",
+      role: "Prioritizes live hosts and crawled endpoints from Subfinder, Amass, httpx, and Katana summaries.",
+      constraint: "Advisory only — cannot expand target scope."
+    },
+    {
+      id: "scan-strategist",
+      name: "Scan Strategist",
+      stage: "Stage 4",
+      role: "Plans Nmap port ranges and Nuclei template categories at low request rates.",
+      constraint: "No aggressive, destructive, or DoS profiles."
+    },
+    {
+      id: "template-selector",
+      name: "Template Selector",
+      stage: "Stage 5",
+      role: "Matches detected technologies (such as WordPress or nginx) to existing Nuclei templates.",
+      constraint: "Selects only from verified template library."
+    },
+    {
+      id: "template-generator",
+      name: "Template Generator",
+      stage: "Stage 5",
+      role: "Drafts a candidate YAML template when no existing template fits a detected pattern.",
+      constraint: "Draft: human approval required before use. Never runs automatically."
+    },
+    {
+      id: "finding-triage",
+      name: "Finding Triage",
+      stage: "Stage 7",
+      role: "Groups duplicate outputs, suggests priority, writes plain-language explanations, and flags manual checks.",
+      constraint: "Human reviewer assigns final status."
+    }
+  ],
+
+  targets: [
+    { host: "example-target.test", tech: ["nginx", "PHP"], status: "Live (Demo)" },
+    { host: "app.example-target.test", tech: ["Apache", "WordPress", "MySQL"], status: "Live (Demo)" },
+    { host: "api.example-target.test", tech: ["nginx", "PHP"], status: "Live (Demo)" },
+    { host: "dvwa.lab.test", tech: ["Apache", "PHP", "MySQL"], status: "Lab Target (Demo)" }
+  ],
+
+  sampleCounters: {
+    scans: 4,
+    targets: 4,
+    findings: 6,
+    pendingReviews: 3
+  },
+
+  findings: [
+    {
+      id: "F-DEMO-01",
+      title: "Sample critical configuration exposure",
+      severity: "Critical",
+      asset: "api.example-target.test",
+      humanStatus: "Pending",
+      aiSuggestedPriority: "Critical",
+      description: "Illustrative critical-severity entry showing how high-impact exposures are surfaced for immediate human verification.",
+      evidence: "GET /config/backup.json -> 200 OK (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Exposed administrative or credential configuration file can allow unauthorized system access if confirmed.",
+      remediation: "Remove public access to configuration paths and rotate any exposed secrets after human confirmation."
+    },
+    {
+      id: "F-DEMO-02",
+      title: "Exposed configuration file",
+      severity: "High",
+      asset: "api.example-target.test",
+      humanStatus: "Confirmed",
+      aiSuggestedPriority: "High",
+      description: "Publicly reachable environment configuration file detected during scoped Nuclei check.",
+      evidence: "GET /.env -> 200 OK (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Environment files often store database connection strings or API keys and should never be served over HTTP.",
+      remediation: "Block dotfile access at the nginx server block and relocate environment variables outside the web root."
+    },
+    {
+      id: "F-DEMO-03",
+      title: "Directory listing enabled",
+      severity: "Medium",
+      asset: "app.example-target.test",
+      humanStatus: "Needs manual check",
+      aiSuggestedPriority: "Medium",
+      description: "Web server returns an auto-generated index of files under /uploads/.",
+      evidence: "GET /uploads/ -> Index of /uploads (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Directory browsing reveals internal file names and backups; flagged for human check to verify sensitivity.",
+      remediation: "Disable autoindex in Apache/nginx configuration for public directories."
+    },
+    {
+      id: "F-DEMO-04",
+      title: "Reflected input in search parameter on lab target",
+      severity: "Medium",
+      asset: "dvwa.lab.test",
+      humanStatus: "Pending",
+      aiSuggestedPriority: "Medium",
+      description: "Query parameter value echoed in HTML response on the deliberately vulnerable DVWA lab target.",
+      evidence: "GET /search?q=test_probe -> reflected in response body (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Unescaped user input in HTML output may indicate cross-site scripting risk; requires human verification.",
+      remediation: "Apply context-aware output encoding before rendering user-supplied query parameters."
+    },
+    {
+      id: "F-DEMO-05",
+      title: "Missing security headers",
+      severity: "Low",
+      asset: "example-target.test",
+      humanStatus: "Confirmed",
+      aiSuggestedPriority: "Low",
+      description: "Response omits Content-Security-Policy and X-Frame-Options headers.",
+      evidence: "HTTP/1.1 200 OK — missing CSP, X-Frame-Options (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Missing defence-in-depth headers increases exposure to clickjacking and script injection.",
+      remediation: "Configure standard security response headers at the reverse proxy layer."
+    },
+    {
+      id: "F-DEMO-06",
+      title: "Server version disclosed",
+      severity: "Informational",
+      asset: "example-target.test",
+      humanStatus: "False positive",
+      aiSuggestedPriority: "Informational",
+      description: "HTTP Server header includes web server software version banner.",
+      evidence: "Server: nginx/1.x (Demonstration placeholder)",
+      aiExplanation: "AI-suggested: Version banners help fingerprint software; marked informational for low-priority hygiene.",
+      remediation: "Set server_tokens off in nginx if banner minimization is desired."
+    }
+  ],
+
+  draftTemplateYaml: `id: draft-missing-security-headers
+info:
+  name: Missing Security Headers Check (Draft)
+  author: vai-ai-template-generator
+  severity: low
+  description: >
+    Draft: human approval required before use.
+    Checks whether key defensive HTTP headers are absent.
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}"
+    matchers:
+      - type: word
+        part: header
+        words:
+          - "Content-Security-Policy"
+        negative: true`,
+
+  researchFigures: [
+    {
+      stat: "Up to 13%",
+      text: "Best agent exploited only up to 13% of real critical vulnerabilities [9].",
+      source: "CVE-Bench [9], 2025 — From published research, not results of this project"
+    },
+    {
+      stat: "69 of 132",
+      text: "Only 69 of 132 reported successful runs had proper evidence [10].",
+      source: "Failure study [10], 2026 — From published research, not results of this project"
+    }
+  ],
+
+  techStack: [
+    { group: "Frontend", items: ["React", "TypeScript", "Tailwind CSS"] },
+    { group: "Backend & API", items: ["Python", "FastAPI", "REST APIs"] },
+    { group: "Reconnaissance", items: ["Subfinder", "Amass", "httpx", "Katana"] },
+    { group: "Assessment", items: ["Nmap", "Nuclei"] },
+    { group: "AI Layer", items: ["OpenAI / Claude API"] },
+    { group: "Data & Tasks", items: ["SQLAlchemy", "SQLite (dev) / PostgreSQL (prod)", "asyncio background tasks", "Celery + Redis (optional)"] },
+    { group: "Containers", items: ["Docker", "Docker Compose"] }
+  ],
+
+  safetyControls: [
+    "Written permission required; scope checked in backend code before every tool runs.",
+    "Low request rates; no destructive or DoS testing.",
+    "Target content is treated as data, never instructions.",
+    "If real passwords or personal data appear, testing stops and the data is not kept.",
+    "Practice on lab targets such as DVWA."
+  ]
+};
+</script>
+  <script data-stitch-original-src="15fe4d58f0bcca2e===../../app.js">/* VAI.AI Shared Frontend Logic — Design-Stage Prototype */
+(function () {
+  function initReveals() {
+    var reveals = document.querySelectorAll('.vai-reveal');
+    if (!reveals.length) return;
+
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion || !('IntersectionObserver' in window)) {
+      reveals.forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    reveals.forEach(function (el, idx) {
+      var delay = Math.min((idx % 4) * 70, 240);
+      el.style.transitionDelay = delay + 'ms';
+      observer.observe(el);
+    });
+  }
+
+  function initMobileMenu() {
+    var toggleBtn = document.getElementById('mobile-menu-toggle');
+    var mobileNav = document.getElementById('mobile-nav-drawer');
+    if (!toggleBtn || !mobileNav) return;
+
+    toggleBtn.addEventListener('click', function () {
+      var isHidden = mobileNav.classList.contains('hidden');
+      mobileNav.classList.toggle('hidden', !isHidden);
+      toggleBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+  }
+
+  function initIllustrativeButtons() {
+    var buttons = document.querySelectorAll('[data-illustrative-trigger]');
+    var toast = document.getElementById('illustrative-toast');
+    if (!buttons.length || !toast) return;
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        toast.classList.remove('hidden');
+        clearTimeout(toast._hideTimer);
+        toast._hideTimer = setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3500);
+      });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initReveals();
+    initMobileMenu();
+    initIllustrativeButtons();
+  });
+})();
+</script>
+  <script>
+    (function () {
+      var toggle = document.getElementById('sidebar-mobile-toggle');
+      var drawer = document.getElementById('sidebar-mobile-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden', !isHidden);
+          toggle.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      var repButtons = document.querySelectorAll('[data-report-id]');
+      var reportTitle = document.getElementById('report-title');
+      var reportSummary = document.getElementById('report-summary-text');
+
+      repButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-report-id');
+          repButtons.forEach(function (b) {
+            b.className = 'text-left p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-2 min-h-[44px] vai-card-lift';
+          });
+          btn.className = 'text-left p-4 rounded-md bg-stage-human-container/30 border-2 border-stage-human flex flex-col gap-2 min-h-[44px] vai-card-lift';
+
+          if (id === 'rep-2') {
+            reportTitle.textContent = 'Assessment Report — dvwa.lab.test (Lab Demo)';
+            reportSummary.textContent = 'Illustrative lab target report for dvwa.lab.test demonstrating reflected search parameter and security header checks under human review.';
+          } else {
+            reportTitle.textContent = 'Assessment Report — example-target.test';
+            reportSummary.textContent = 'Illustrative assessment summary for authorized targets (example-target.test, app.example-target.test, api.example-target.test, dvwa.lab.test). Trusted tools executed scoped checks; Finding Triage grouped 6 sample findings for human review.';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
